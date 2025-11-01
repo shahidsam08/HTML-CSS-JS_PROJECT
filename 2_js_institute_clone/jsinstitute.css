@@ -1,0 +1,290 @@
+/* || RESET */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* ||GENERAL */
+body {
+    height: 126vh;
+    font-family: sans-serif;
+    background-color: #FFBB00;
+    user-select: none;
+    /* transform: translateY(600);
+    transition-property: background-color,transform;
+    transition-duration: 5s;
+    transition-timing-function: ease-in-out; */
+    
+    animation-name: change;
+    animation-iteration-count: infinite;
+    animation-duration: 9s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0.2s;
+    animation-direction:alternate-reverse;
+    animation-fill-mode:forwards;
+}
+
+@keyframes change {
+    0% {
+        background-image: linear-gradient(#cdc7c7, #f3c956);
+        
+    }
+    25% {
+         background-image: linear-gradient(rgb(189, 181, 181), #deb239);
+    }
+    50% {
+         background-image: linear-gradient(rgb(193, 169, 169), #edb722);
+    }
+    75% {
+        background-image: linear-gradient(rgb(212, 208, 208), #e0b231);
+    }
+    100% {
+        background-image: linear-gradient(#cdc4c4, #f3c956);
+    }
+}
+
+:root {
+    --link-decoration : none;
+    --link-color : black;
+}
+/* || CONTAINER ONE */
+nav {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+    padding: 1.3rem 0rem;
+    border-bottom: 0.3px solid rgb(193, 192, 192);
+    position: fixed;
+    background-color: hsla(44, 100%, 50%, 0.531);
+    backdrop-filter: blur(12px);
+}
+
+
+.container--one {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+}
+
+.small--text {
+    font-size: xx-small;
+}
+ 
+span {
+    font-size: 1.6rem;
+    letter-spacing: 0.22rem;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+
+/* || CONTAINER TWO */
+.container--two {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    font-weight: 600;
+}
+
+.container--two button  {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    color: white;
+    gap: 1rem;
+    padding: 0.9rem 0.8rem;
+    background-color: #FFBB00;
+    border: none;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition-property: transform, background-color;
+    transition-duration: 1s;
+    transition-timing-function: ease-in-out;
+    
+}
+
+.container--two button:hover {
+    background-color: #bc8e0f;
+    transform: scale(104%);
+}
+
+
+.button--cart {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* || APPLY ON BOTH */
+nav a {
+    text-decoration: var(--link-decoration);
+    color: var(--link-color);
+    
+}
+nav a:hover {
+    color: rgba(77, 76, 76, 0.934);
+}
+
+/* || MAIN PART */
+main{
+    height: 110vh;
+    display: flex;
+    flex-direction: column;
+    column-gap: 1rem;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.section--one {
+    width: 50%;
+    text-align: center;
+}
+
+.build-own {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.javascript--text {
+    font-size: 5rem;
+    font-weight:900;
+    margin-bottom: 2.5rem;
+}
+.paragraph-element {
+    font-size: 0.98rem;
+    margin-bottom: 1.5rem;
+    color: rgb(141, 140, 140);
+    line-height: 1.5rem;
+    word-spacing: 0.2rem;
+    letter-spacing: 0.005rem;
+}
+.section--one-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1.3rem;
+    padding: 1rem;
+}
+.section--one-buttons button {
+    padding: 1rem 1rem;
+    font-size: 1.1rem;
+    border: none;
+    background-color: #FFBB00;
+    border-radius: 2rem;
+    color: white;
+    transition-property: transform, background-color;
+    transition-duration: 0.4s;
+    transition-timing-function: ease-in-out;
+}
+
+
+
+.section--one-buttons button:hover {
+    transform: translateY(-0.3rem);
+    background-color: #c2951a;
+}
+.second--button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: white;
+    color: white;
+}
+
+.second-button-link {
+    text-decoration: none;
+}
+
+
+/* || FOOTER PART */
+
+/* || footer section one part editing */
+footer {
+    height: 16vh;
+    background-color: #333333;
+}
+
+
+.footer--section-one {
+    height: 8vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 4rem;
+}
+
+.section--one-image {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+.section--one-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.section--one-links div a {
+    text-decoration: none;
+    color: rgb(255, 248, 248);
+}
+
+/* || footer section two editing */
+.footer--section-two {
+    height: 8vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size:0.8rem;
+    color: #888888;
+    gap: 4rem;
+}
+.section--two-links {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+.copyright-paragraph {
+    padding: 0.2rem;
+}
+.copyright-paragraph:hover {
+    background-color: #888888;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+.section--two-links div a {
+    color: #888888;
+    text-decoration: none;
+    padding: 0.2rem;
+}
+
+.section--two-links div a:hover {
+    background-color: #888888;
+    color: white;
+    border-radius: 0.5rem;
+}
